@@ -14,7 +14,7 @@ description: 发放一些福利
 
 **在线代理：**[**https://github.com/netptop/siteproxy**](https://github.com/netptop/siteproxy)
 
-**ChromeGo提取(备用)：**[**https://github.com/Overbye/ChromeGO-extractNodes**](https://github.com/Overbye/ChromeGO-extractNodes)
+**ChromeGo提取(备用)：**[**https://github.com/shiteThings/extractNodes**](https://github.com/shiteThings/extractNodes)
 
 **ChromeGo订阅(来自**[**https://github.com/linzjian666/chromego\_extractor**](https://github.com/linzjian666/chromego_extractor)**):**
 
